@@ -3,6 +3,17 @@
  "noticias": [
   {
    "fecha": "2026-11-28",
+   "tema": "datos",
+   "es": "Korea Post, el servicio postal estatal de Corea del Sur, confirmó el 28 de noviembre que un ataque informático a la función de cambio de lugar de entrega de su Oficina de Correos por Internet móvil expuso nombres, direcciones y teléfonos de al menos 113.855 destinatarios de correo certificado; la cifra sale del análisis de un solo día de datos y el alcance total sigue investigándose, los registros afectados son de envíos entre el 17 y el 24 de noviembre, el organismo detectó indicios el miércoles 25, pidió una investigación policial, suspendió temporalmente esa función y bloqueó el acceso a su web móvil desde direcciones IP extranjeras; su presidente, Park In-hwan, pidió disculpas.",
+   "en": "Korea Post, South Korea's state postal service, confirmed on 28 November that a hack of the delivery-location change feature of its mobile Internet Post Office exposed the names, addresses and phone numbers of at least 113,855 registered-mail recipients; the figure comes from analysing a single day's data and the full extent is still under investigation, the affected records cover items delivered between 17 and 24 November, the agency noticed signs of the breach on Wednesday 25, requested a police investigation, temporarily suspended that feature and blocked access to its mobile website from overseas IP addresses; its president, Park In-hwan, apologised.",
+   "pt": "a Korea Post, o serviço postal estatal da Coreia do Sul, confirmou a 28 de novembro que um ataque informático à função de alteração do local de entrega da sua Estação de Correios na Internet móvel expôs nomes, moradas e telefones de pelo menos 113.855 destinatários de correio registado; o número resulta da análise de um único dia de dados e o alcance total continua a ser investigado, os registos afetados são de envios entre 17 e 24 de novembro, o organismo detetou indícios na quarta-feira 25, pediu uma investigação policial, suspendeu temporariamente essa função e bloqueou o acesso ao seu site móvel a partir de endereços IP estrangeiros; o seu presidente, Park In-hwan, pediu desculpa.",
+   "fuentes": [
+    "https://www.koreaherald.com/article/10952405",
+    "https://www.koreajoongangdaily.com/business/korea-posts-mobile-service-hacked-with-personal-data-of-at-least-113000-customers-leaked/12995327"
+   ]
+  },
+  {
+   "fecha": "2026-11-28",
    "tema": "cables",
    "es": "la Autoridad de Telecomunicaciones de Pakistán (PTA) confirmó el sábado 28 de noviembre que la avería del cable submarino SEA-ME-WE 5 (SMW5), a unos 11 km de la costa paquistaní, ya está reparada y que internet volvió a la normalidad en todo el país, ocho días antes del 6 de diciembre que Transworld Associates había dado como fecha prevista; la reparación la hicieron Transworld y el consorcio internacional del SMW5, un sistema de unos 20.000 km entre Singapur y Francia, mientras el tráfico se desviaba por otros enlaces internacionales; es la segunda avería de ese cable este año, tras la de julio.",
    "en": "the Pakistan Telecommunication Authority (PTA) confirmed on Saturday 28 November that the fault on the SEA-ME-WE 5 (SMW5) submarine cable, about 11 km off Pakistan's coast, has been repaired and that internet across the country is back to normal, eight days before the 6 December date Transworld Associates had given as its target; the repair was carried out by Transworld and the international SMW5 consortium, a system of about 20,000 km between Singapore and France, while traffic was rerouted over other international links; it is the cable's second fault this year, after July's.",
@@ -91,6 +102,17 @@
   },
   {
    "fecha": "2026-11-23",
+   "tema": "centros",
+   "es": "el concejo de Aurora (Colorado, EE. UU.) aprobó por unanimidad el lunes 23 de noviembre una moratoria temporal a nuevos centros de datos al oeste y al sur del cruce de la interestatal 70 con Powhaton Road, es decir, en la mayor parte de la ciudad: entra en vigor de inmediato y dura hasta después del 30 de septiembre de 2027 o hasta que el concejo apruebe normas de uso del suelo, y no afecta a los proyectos cuya solicitud ya estaba admitida; esa misma noche la promotora Vantage Data Centers anunció que renuncia al terreno de su campus Trident, junto a los barrios de Windler y The Reserve, aunque busca otro sitio, y el concejo también votó una prohibición de incentivos fiscales a centros de datos que necesita una segunda votación.",
+   "en": "Aurora (Colorado, USA) city council unanimously approved on Monday 23 November a temporary moratorium on new data centres west and south of the junction of Interstate 70 and Powhaton Road, that is, in most of the city: it takes effect immediately and lasts until after 30 September 2027 or until the council adopts land-use rules, and it does not affect projects whose applications had already been accepted; that same night developer Vantage Data Centers announced it is dropping the site of its Trident campus, next to the Windler and The Reserve neighbourhoods, though it is looking for another location, and the council also voted for a ban on tax incentives for data centres that needs a second vote.",
+   "pt": "a câmara municipal de Aurora (Colorado, EUA) aprovou por unanimidade na segunda-feira 23 de novembro uma moratória temporária a novos centros de dados a oeste e a sul do cruzamento da interestadual 70 com a Powhaton Road, ou seja, na maior parte da cidade: entra em vigor de imediato e dura até depois de 30 de setembro de 2027 ou até que a câmara aprove regras de uso do solo, e não afeta os projetos cujo pedido já estava admitido; nessa mesma noite a promotora Vantage Data Centers anunciou que desiste do terreno do seu campus Trident, junto aos bairros de Windler e The Reserve, embora procure outro local, e a câmara votou também uma proibição de incentivos fiscais a centros de dados que precisa de uma segunda votação.",
+   "fuentes": [
+    "https://sentinelcolorado.com/metro/aurora-city-council-passes-data-center-moratorium-through-september-2027/",
+    "https://www.cbsnews.com/colorado/news/aurora-passes-partial-data-center-moratorium-trident-cancels-site-plans/"
+   ]
+  },
+  {
+   "fecha": "2026-11-23",
    "tema": "datos",
    "es": "Tower Records Japan reconoció que un ciberataque detectado el jueves 19 de noviembre, que obligó a cerrar su tienda en línea, pudo exponer los datos de unos 11 millones de clientes: los datos de acceso (correo, número de socio y contraseña cifrada) de 10.214.652 personas, los datos de socio (nombre, apodo, fecha de nacimiento, sexo y código postal) de 2.784.514 y las direcciones de entrega con teléfono de 776.953; según la empresa no se filtraron datos de tarjetas, los envíos se reanudaban el lunes y la tienda seguía cerrada sin fecha de reapertura.",
    "en": "Tower Records Japan acknowledged that a cyberattack detected on Thursday 19 November, which forced it to shut its online store, may have exposed the data of about 11 million customers: the login details (email, member ID and hashed password) of 10,214,652 people, the member details (name, nickname, date of birth, gender and postcode) of 2,784,514 and the delivery addresses with phone numbers of 776,953; according to the company no card data was leaked, shipping was to resume on Monday and the store remained closed with no reopening date.",
@@ -98,6 +120,17 @@
    "fuentes": [
     "https://thenextweb.com/news/tower-records-japan-data-breach-11-million-records",
     "https://www.silicon.co.uk/cybersecurity/tower-records-japan-breach-632470"
+   ]
+  },
+  {
+   "fecha": "2026-11-22",
+   "tema": "datos",
+   "es": "la eléctrica estatal surcoreana KEPCO reconoció el domingo 22 de noviembre un ataque informático que robó datos de unos 1,52 millones de personas: 650.487 usuarios de su plataforma de atención al cliente KEPCO ON (nombres, números de registro de residente, datos de cuenta bancaria y de tarjeta, tarifas y facturación eléctrica) y 869.761 usuarios de su sistema de compras electrónicas SRM (426.827 representantes de empresas y 442.934 empleados de KEPCO y de empresas colaboradoras); la empresa lo detectó el viernes, bloqueó el acceso desde IP externas, suspendió los servicios afectados e investiga con el Servicio Nacional de Inteligencia, su presidente Kim Dong-cheol pidió disculpas, y llega un mes después de otra filtración que afectó a 35.528 personas.",
+   "en": "South Korea's state utility KEPCO acknowledged on Sunday 22 November a hack that stole the data of about 1.52 million people: 650,487 users of its KEPCO ON customer service platform (names, resident registration numbers, bank account and credit card details, electricity rates and billing records) and 869,761 users of its SRM e-procurement system (426,827 corporate representatives and 442,934 KEPCO and partner-company employees); the company detected it on Friday, blocked access from external IP addresses, suspended the affected services and is investigating with the National Intelligence Service, its CEO Kim Dong-cheol apologised, and it comes a month after another leak that affected 35,528 people.",
+   "pt": "a elétrica estatal sul-coreana KEPCO reconheceu no domingo 22 de novembro um ataque informático que roubou dados de cerca de 1,52 milhões de pessoas: 650.487 utilizadores da sua plataforma de atendimento ao cliente KEPCO ON (nomes, números de registo de residente, dados de conta bancária e de cartão, tarifas e faturação elétrica) e 869.761 utilizadores do seu sistema de compras eletrónicas SRM (426.827 representantes de empresas e 442.934 funcionários da KEPCO e de empresas parceiras); a empresa detetou-o na sexta-feira, bloqueou o acesso a partir de IP externos, suspendeu os serviços afetados e investiga com o Serviço Nacional de Inteligência, o seu presidente Kim Dong-cheol pediu desculpa, e surge um mês depois de outra fuga que afetou 35.528 pessoas.",
+   "fuentes": [
+    "https://www.koreatimes.co.kr/business/companies/20261122/kepco-reports-another-massive-data-breach",
+    "https://www.koreajoongangdaily.com/business/kepco-data-breach-exposes-personal-information-of-15-million-users/12985064"
    ]
   },
   {
@@ -241,39 +274,6 @@
    "fuentes": [
     "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/adelantos/2026/10/19/europa-y-canada-buscan-tender-nuevo-cable-submarino-para-conectarse-sin-pasar-por-eeuu.shtml",
     "https://thenextweb.com/news/bulk-leif-erikson-cable-canadian-partner"
-   ]
-  },
-  {
-   "fecha": "2026-10-15",
-   "tema": "cables",
-   "es": "Estados Unidos anunció el 15 de octubre 175,8 millones de dólares para cables submarinos en el Caribe y Centroamérica, la mayor partida de un paquete de unos 340 millones presentado en el Diálogo EE. UU.–Caribe en Washington.",
-   "en": "the United States announced on 15 October 175.8 million dollars for undersea cables in the Caribbean and Central America, the largest item in a package of about 340 million presented at the U.S.–Caribbean Dialogue in Washington.",
-   "pt": "os Estados Unidos anunciaram a 15 de outubro 175,8 milhões de dólares para cabos submarinos nas Caraíbas e na América Central, a maior parcela de um pacote de cerca de 340 milhões apresentado no Diálogo EUA–Caraíbas em Washington.",
-   "fuentes": [
-    "https://en.cibercuba.com/noticias/2026-10-16-u1-e199894-s27061-nid343045-eeuu-anuncia-1758-millones-cables-submarinos-caribe",
-    "https://www.cnc3.co.tt/us-announces-more-than-us340m-in-new-caribbean-funding/"
-   ]
-  },
-  {
-   "fecha": "2026-10-15",
-   "tema": "cables",
-   "es": "Malasia eligió Bintulu (Sarawak) como llegada clave de su futuro cable submarino nacional SALAM («cable Madani»), que tendrá 10 puntos de llegada (tres en Sarawak, cinco en Sabah y dos en la península) para unir las tres regiones del país; las obras empezarían en el primer trimestre de 2027 y acabarían a finales de 2029.",
-   "en": "Malaysia picked Bintulu (Sarawak) as a key landing for its future domestic submarine cable SALAM (the \"Madani cable\"), which will have 10 landing points (three in Sarawak, five in Sabah and two in the peninsula) to link the country's three regions; work would start in the first quarter of 2027 and finish at the end of 2029.",
-   "pt": "a Malásia escolheu Bintulu (Sarawak) como amarração-chave do seu futuro cabo submarino nacional SALAM («cabo Madani»), que terá 10 pontos de amarração (três em Sarawak, cinco em Sabah e dois na península) para ligar as três regiões do país; as obras começariam no primeiro trimestre de 2027 e terminariam no final de 2029.",
-   "fuentes": [
-    "https://subtelforum.com/bintulu-named-madani-cable-landing-point/",
-    "https://bernama.com/en/general/news.php?id=2620800"
-   ]
-  },
-  {
-   "fecha": "2026-10-15",
-   "tema": "cables",
-   "es": "cada año se dañan entre 150 y 200 cables submarinos en el mundo, y entre la mitad y el 80 % de los daños los causan anclas y artes de pesca; en el Báltico, un solo barco arrastró su ancla 90 km en diciembre de 2024 y rompió cuatro cables de datos y uno eléctrico.",
-   "en": "between 150 and 200 submarine cables are damaged every year worldwide, and between half and 80% of the damage is caused by anchors and fishing gear; in the Baltic, a single ship dragged its anchor for 90 km in December 2024 and broke four data cables and one power cable.",
-   "pt": "todos os anos se danificam entre 150 e 200 cabos submarinos no mundo, e entre metade e 80 % dos danos são causados por âncoras e artes de pesca; no Báltico, um único navio arrastou a âncora 90 km em dezembro de 2024 e partiu quatro cabos de dados e um elétrico.",
-   "fuentes": [
-    "https://www.infobae.com/tecno/2026/10/15/crecen-los-danos-de-barcos-a-los-cables-submarinos-de-internet-los-casos-que-encendieron-las-alarmas/",
-    "https://www.iscpc.org/"
    ]
   }
  ]
