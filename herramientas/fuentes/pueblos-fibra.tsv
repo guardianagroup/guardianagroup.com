@@ -183,22 +183,22 @@ pagopago	AS	-14.27806	-170.7025	11500	Pago Pago
 tafuna	AS	-14.33583	-170.72	7988	Tāfuna
 utulei	AS	-14.28694	-170.68306	683	Utulei
 vaitogi	AS	-14.35259	-170.73796	1436	Vaitogi
-amstetten	AT	48.1229	14.87206	15559	Amstetten
-bludenz	AT	47.15476	9.82255	15102	Bludenz
-bregenz	AT	47.50311	9.7471	29806	Bregenz
-bruckandermur	AT	47.406	15.258	9093	Bruck an der Mur
-dornbirn	AT	47.41427	9.74195	49278	Dornbirn
-feldkirch	AT	47.23645	9.59734	33420	Feldkirch
+amstetten	AT	48.1229	14.87206	15630	Amstetten
+bludenz	AT	47.15476	9.82255	13985	Bludenz
+bregenz	AT	47.50311	9.7471	28907	Bregenz
+bruckandermur	AT	47.406	15.258	8918	Bruck an der Mur
+dornbirn	AT	47.41427	9.74195	52252	Dornbirn
+feldkirch	AT	47.23645	9.59734	36643	Feldkirch
 graz	AT	47.06733	15.44197	303270	Graz
-innsbruck	AT	47.26266	11.39454	132493	Innsbruck
-landeck	AT	47.13988	10.56593	7725	Landeck
-linz	AT	48.30639	14.28611	204846	Linz
-muerzzuschlag	AT	47.6066	15.67226	5975	Mürzzuschlag
-salzburg	AT	47.79941	13.04399	157245	Salzburg
-sanktpoelten	AT	48.20762	15.63725	21911	Sankt Pölten
+innsbruck	AT	47.26266	11.39454	19966	Innsbruck
+landeck	AT	47.13988	10.56593	7766	Landeck
+linz	AT	48.30639	14.28611	214272	Linz
+muerzzuschlag	AT	47.6066	15.67226	5408	Mürzzuschlag
+salzburg	AT	47.79941	13.04399	157834	Salzburg
+sanktpoelten	AT	48.20762	15.63725	24594	Sankt Pölten
 vienna	AT	48.20849	16.37208	1691468	Vienna
-wels	AT	48.16667	14.03333	16857	Wels
-wienerneustadt	AT	47.80485	16.23196	44820	Wiener Neustadt
+wels	AT	48.16667	14.03333	18110	Wels
+wienerneustadt	AT	47.80485	16.23196	50025	Wiener Neustadt
 adelaida	AU	-34.92866	138.59863	1469163	Adelaide
 adelaide	AU	-34.92866	138.59863	1469163	Adelaide
 albury	AU	-36.07482	146.92401	5323	Albury
@@ -2327,7 +2327,7 @@ shymkent	KZ	42.30988	69.60042	1200000	Shymkent
 taldykorgan	KZ	45.01556	78.37389	116558	Taldykorgan
 taraz	KZ	42.89799	71.37334	358153	Taraz
 turkestan	KZ	43.29458	68.25685	227098	Turkistan
-ustkamenogorsk	KZ	49.97143	82.60586	319067	Ust-Kamenogorsk
+ustkamenogorsk	KZ	49.97143	82.60586	319067	Öskemen
 attapeu	LA	14.81071	106.83184	4297	Attapeu
 boten	LA	21.17642	101.66563	1525	Ban Botèn
 dansavan	LA	16.62478	106.57752	1868	Ban Dansavan
