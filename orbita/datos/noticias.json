@@ -2,6 +2,39 @@
  "nota": "Noticias sobre cables, centros de datos, datos personales y GUARDIANA, cada una confirmada por al menos dos fuentes públicas (las URL quedan aquí; en pantalla solo se dice «Noticia verificada»). Las añade la agencia; la tarea programada «Noticias Órbita» las renueva.",
  "noticias": [
   {
+   "fecha": "2026-11-30",
+   "tema": "cables",
+   "es": "TM Technology Services (TM Tech), filial de Telekom Malaysia, empezará el 15 de diciembre de 2026 el cable submarino SALAM (Sambungan Kabel Dasar Laut MADANI), de hasta 2.700 millones de ringgits financiados por el fondo de servicio universal del regulador MCMC: cuatro tramos que unirán la península de Malasia con Sarawak y Sabah, con cuatro pares de fibra reservados para necesidades estratégicas del país (nube soberana, servicios digitales del Gobierno y ciberseguridad) y entrada en servicio por fases hasta el primer trimestre de 2030; según el aviso de TM a la bolsa de Kuala Lumpur, TM Tech se encargará de operarlo y mantenerlo durante 25 años.",
+   "en": "TM Technology Services (TM Tech), a subsidiary of Telekom Malaysia, will start on 15 December 2026 the SALAM submarine cable (Sambungan Kabel Dasar Laut MADANI), worth up to 2.7 billion ringgit funded by regulator MCMC's universal service fund: four segments linking Peninsular Malaysia with Sarawak and Sabah, with four fibre pairs reserved for the country's strategic needs (sovereign cloud, government digital services and cybersecurity) and phased completion by the first quarter of 2030; according to TM's notice to the Kuala Lumpur stock exchange, TM Tech will operate and maintain it for 25 years.",
+   "pt": "a TM Technology Services (TM Tech), filial da Telekom Malaysia, começará a 15 de dezembro de 2026 o cabo submarino SALAM (Sambungan Kabel Dasar Laut MADANI), de até 2.700 milhões de ringgits financiados pelo fundo de serviço universal do regulador MCMC: quatro troços que ligarão a península da Malásia a Sarawak e Sabah, com quatro pares de fibra reservados para necessidades estratégicas do país (nuvem soberana, serviços digitais do Governo e cibersegurança) e entrada em serviço por fases até ao primeiro trimestre de 2030; segundo o aviso da TM à bolsa de Kuala Lumpur, a TM Tech encarregar-se-á de o operar e manter durante 25 anos.",
+   "fuentes": [
+    "https://www.dagangnews.com/article/terkini/tm-tech-mulakan-projek-kabel-dasar-laut-salam-bernilai-rm27-bilion-mulai-15-disember-tanggung-penyelenggaraan-25-tahun-78526",
+    "https://www.submarinenetworks.com/en/systems/intra-asia/salam/malaysian-mcmc-awards-tm-rm2-7-billion-salam-subsea-cable-project"
+   ]
+  },
+  {
+   "fecha": "2026-11-29",
+   "tema": "centros",
+   "es": "Google confirmó el domingo 29 de noviembre que ha parado las obras de su centro de datos de Farciennes, junto a Charleroi (Valonia, Bélgica), después de que inspectores de la región ordenaran a unos 300 obreros detener los trabajos: el permiso modificado para construir menos edificios refrigerados con agua del río Sambre fue rechazado en agosto por el ministro valón de Ordenación del Territorio, François Desquesnes, por el consumo de agua, Google recurrió y siguió construyendo, Greenpeace Bélgica presentó una acción legal urgente, y la empresa dice que su permiso original de 2024, para instalaciones refrigeradas por aire, sigue siendo válido y que espera «indicaciones adicionales» de las autoridades.",
+   "en": "Google confirmed on Sunday 29 November that it has halted work on its data centre in Farciennes, next to Charleroi (Wallonia, Belgium), after regional inspectors ordered about 300 construction workers to stop: the amended permit for fewer buildings cooled with water from the River Sambre was refused in August by Wallonia's planning minister, François Desquesnes, over water use, Google appealed and kept building, Greenpeace Belgium brought urgent legal action, and the company says its original 2024 permit, for air-cooled facilities, remains valid and that it is awaiting \"additional guidance\" from the authorities.",
+   "pt": "a Google confirmou no domingo 29 de novembro que parou as obras do seu centro de dados de Farciennes, junto a Charleroi (Valónia, Bélgica), depois de inspetores da região terem ordenado a cerca de 300 operários que parassem os trabalhos: a licença alterada para construir menos edifícios refrigerados com água do rio Sambre foi recusada em agosto pelo ministro valão do Ordenamento do Território, François Desquesnes, pelo consumo de água, a Google recorreu e continuou a construir, a Greenpeace Bélgica apresentou uma ação legal urgente, e a empresa diz que a sua licença original de 2024, para instalações refrigeradas a ar, continua válida e que aguarda «indicações adicionais» das autoridades.",
+   "fuentes": [
+    "https://dataconomy.com/2026/11/30/belgium-orders-google-to-halt-data-center-construction",
+    "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+   ]
+  },
+  {
+   "fecha": "2026-11-29",
+   "tema": "datos",
+   "es": "New Balance Japan avisó de que el ciberataque a KARTE, la plataforma de análisis y marketing de la japonesa PLAID que usa en su tienda en línea, pudo exponer hasta 3,74 millones de registros de clientes (número de cliente, sexo, fecha de nacimiento y nombre del producto comprado) y unas 120.000 direcciones de correo en forma cifrada (hash); según la empresa no se vieron afectados nombres completos, teléfonos, tarjetas ni contraseñas, el acceso indebido se produjo en el proveedor y no en su propia tienda, y la actualización de PLAID del 20 de noviembre cifra en 570 las empresas japonesas afectadas por el incidente.",
+   "en": "New Balance Japan warned that the cyberattack on KARTE, the customer analytics and marketing platform of Japanese firm PLAID used by its online store, may have exposed up to 3.74 million customer records (customer number, gender, date of birth and name of the product purchased) and about 120,000 email addresses in hashed form; according to the company no full names, phone numbers, card details or passwords were affected, the unauthorised access took place at the vendor rather than at its own store, and PLAID's 20 November update puts the number of Japanese companies hit by the incident at 570.",
+   "pt": "a New Balance Japan avisou que o ciberataque à KARTE, a plataforma de análise e marketing da japonesa PLAID que usa na sua loja em linha, pode ter exposto até 3,74 milhões de registos de clientes (número de cliente, sexo, data de nascimento e nome do produto comprado) e cerca de 120.000 endereços de e-mail em forma cifrada (hash); segundo a empresa não foram afetados nomes completos, telefones, cartões nem palavras-passe, o acesso indevido ocorreu no fornecedor e não na sua própria loja, e a atualização da PLAID de 20 de novembro aponta para 570 empresas japonesas afetadas pelo incidente.",
+   "fuentes": [
+    "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "https://cybersecuritynews.com/new-balance-japan-data-breach"
+   ]
+  },
+  {
    "fecha": "2026-11-28",
    "tema": "datos",
    "es": "Korea Post, el servicio postal estatal de Corea del Sur, confirmó el 28 de noviembre que un ataque informático a la función de cambio de lugar de entrega de su Oficina de Correos por Internet móvil expuso nombres, direcciones y teléfonos de al menos 113.855 destinatarios de correo certificado; la cifra sale del análisis de un solo día de datos y el alcance total sigue investigándose, los registros afectados son de envíos entre el 17 y el 24 de noviembre, el organismo detectó indicios el miércoles 25, pidió una investigación policial, suspendió temporalmente esa función y bloqueó el acceso a su web móvil desde direcciones IP extranjeras; su presidente, Park In-hwan, pidió disculpas.",
@@ -32,6 +65,17 @@
    "fuentes": [
     "https://www.federalregister.gov/documents/2026/11/27/2026-24077/agency-information-collection-proposed-new-survey",
     "https://casrai.org/news/doe-eia-energy-information-collection-surveys-omb-review-notice-2026-24077"
+   ]
+  },
+  {
+   "fecha": "2026-11-26",
+   "tema": "datos",
+   "es": "1Password reconoció el 26 de noviembre que un atacante tomó el control de la cuenta corporativa de GitHub de un empleado, accedió al código fuente y al sistema de integración continua e introdujo código malicioso en servicios internos que descargaron datos administrativos de una parte de sus usuarios: nombres, correos, identificadores de cuenta, fechas de alta y de último acceso, claves públicas, parámetros SRP y los códigos de algunos correos de invitación, alta y recuperación; la empresa, que empezó a investigar el 19 de noviembre, asegura que el contenido de las bóvedas no fue accesible en ningún momento, no dice cuántos usuarios se vieron afectados, ha alargado esos códigos de seis dígitos a diez caracteres y avisa de posibles correos de phishing.",
+   "en": "1Password acknowledged on 26 November that an attacker took over an employee's corporate GitHub account, reached its source code and CI/CD system and pushed malicious code into internal services that downloaded administrative data on a subset of its users: names, email addresses, account identifiers, sign-up and last sign-in dates, public keys, SRP parameters and the codes in some invitation, provisioning and recovery emails; the company, which began investigating on 19 November, says vault contents were never accessible, does not say how many users were affected, has lengthened those codes from six digits to ten characters and warns of possible phishing emails.",
+   "pt": "a 1Password reconheceu a 26 de novembro que um atacante tomou o controlo da conta corporativa de GitHub de um funcionário, acedeu ao código-fonte e ao sistema de integração contínua e introduziu código malicioso em serviços internos que descarregaram dados administrativos de uma parte dos seus utilizadores: nomes, e-mails, identificadores de conta, datas de registo e de último acesso, chaves públicas, parâmetros SRP e os códigos de alguns e-mails de convite, ativação e recuperação; a empresa, que começou a investigar a 19 de novembro, garante que o conteúdo dos cofres nunca esteve acessível, não diz quantos utilizadores foram afetados, alongou esses códigos de seis dígitos para dez caracteres e alerta para possíveis e-mails de phishing.",
+   "fuentes": [
+    "https://www.helpnetsecurity.com/2026/11/26/1password-breach-github-customer-records/",
+    "https://www.infosecurity-magazine.com/news/1password-github-account-backend/"
    ]
   },
   {
@@ -230,50 +274,6 @@
    "fuentes": [
     "https://www.datacenterdynamics.com/en/news/memphis-data-center-moratorium-xai-elon-musk/",
     "https://www.newsweek.com/memphis-faces-data-center-reckoning-as-freeze-sparks-city-hall-brawl-12596729"
-   ]
-  },
-  {
-   "fecha": "2026-10-20",
-   "tema": "cables",
-   "es": "mandos de la Guardia Revolucionaria de Irán advirtieron los días 19 y 21 de octubre de que los cables submarinos de internet que cruzan el estrecho de Ormuz podrían ser objetivo si se ataca a Irán; su portavoz afirmó que siete grandes cables pasan bajo ese estrecho.",
-   "en": "commanders of Iran's Revolutionary Guards warned on 19 and 21 October that the undersea internet cables crossing the Strait of Hormuz could be targeted if Iran is attacked; their spokesman claimed that seven major cables run beneath the strait.",
-   "pt": "comandantes da Guarda Revolucionária do Irão avisaram a 19 e 21 de outubro que os cabos submarinos de internet que atravessam o estreito de Ormuz poderiam ser alvo se o Irão for atacado; o seu porta-voz afirmou que sete grandes cabos passam sob esse estreito.",
-   "fuentes": [
-    "https://www.tasnimnews.ir/en/news/2026/10/21/3728916/undersea-internet-cables-in-strait-of-hormuz-could-be-targeted-if-iran-is-attacked-irgc-commander",
-    "https://vinnews.com/2026/10/20/irgc-spokesman-warns-of-control-over-seven-vital-undersea-internet-cables-in-strait-of-hormuz/"
-   ]
-  },
-  {
-   "fecha": "2026-10-20",
-   "tema": "redes",
-   "es": "Orange apagó el 20 de octubre su red 2G en los 43 últimos departamentos de la Francia continental (París, Lyon, Lille, Burdeos…), 34 años después de lanzarla como Itinéris; solo quedará encendida en zonas blancas hasta el 15 de diciembre, y SFR y Bouygues la apagarán entre noviembre y diciembre.",
-   "en": "on 20 October Orange switched off its 2G network in the last 43 departments of mainland France (Paris, Lyon, Lille, Bordeaux…), 34 years after launching it as Itinéris; it will stay on only in regulatory coverage gaps until 15 December, and SFR and Bouygues will switch theirs off between November and December.",
-   "pt": "a Orange desligou a 20 de outubro a sua rede 2G nos últimos 43 departamentos da França continental (Paris, Lyon, Lille, Bordéus…), 34 anos depois de a lançar como Itinéris; só ficará ligada em zonas brancas até 15 de dezembro, e a SFR e a Bouygues desligarão as suas entre novembro e dezembro.",
-   "fuentes": [
-    "https://www.clubic.com/actualite-635053-orange-vient-d-eteindre-la-2g-presque-partout-en-france-sfr-et-bouygues-telecom-vont-tres-vite-suivre.html",
-    "https://www.degrouptest.com/actualite/c-est-fini-orange-tourne-la-page-de-la-2g-apres-34-ans-de-service"
-   ]
-  },
-  {
-   "fecha": "2026-10-20",
-   "tema": "cables",
-   "es": "el cable Medusa tocó tierra el 17 de octubre en Bengasi, su primera llegada a Libia, y ya tiene instalado el tramo de orilla; es un sistema abierto de más de 8.700 km por el Mediterráneo, con hasta 24 pares de fibra y 20 Tbit/s por par, y la segunda llegada libia prevista es Trípoli.",
-   "en": "the Medusa cable landed on 17 October in Benghazi, its first landing in Libya, and the shore-end section is now installed; it is an open system of more than 8,700 km across the Mediterranean, with up to 24 fibre pairs and 20 Tbit/s per pair, and the second Libyan landing planned is Tripoli.",
-   "pt": "o cabo Medusa chegou a terra a 17 de outubro em Bengasi, a sua primeira amarração na Líbia, e já tem instalado o troço de costa; é um sistema aberto de mais de 8.700 km pelo Mediterrâneo, com até 24 pares de fibra e 20 Tbit/s por par, e a segunda amarração líbia prevista é Trípoli.",
-   "fuentes": [
-    "https://subtelforum.com/medusa-completes-benghazi-shore-end-installation/",
-    "https://techafricanews.com/?p=89396"
-   ]
-  },
-  {
-   "fecha": "2026-10-19",
-   "tema": "cables",
-   "es": "la noruega Bulk busca un socio canadiense para construir Leif Erikson, un cable de unos 4.600 km entre el sur de Noruega y Terranova que uniría Europa y Canadá sin pasar por Estados Unidos; costaría más de 620 millones de dólares y aún no tiene financiación ni permisos.",
-   "en": "Norway's Bulk is looking for a Canadian partner to build Leif Erikson, a cable of about 4,600 km between southern Norway and Newfoundland that would link Europe and Canada without passing through the United States; it would cost over 620 million dollars and has no financing or permits yet.",
-   "pt": "a norueguesa Bulk procura um sócio canadiano para construir o Leif Erikson, um cabo de cerca de 4.600 km entre o sul da Noruega e a Terra Nova que ligaria a Europa ao Canadá sem passar pelos Estados Unidos; custaria mais de 620 milhões de dólares e ainda não tem financiamento nem licenças.",
-   "fuentes": [
-    "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/adelantos/2026/10/19/europa-y-canada-buscan-tender-nuevo-cable-submarino-para-conectarse-sin-pasar-por-eeuu.shtml",
-    "https://thenextweb.com/news/bulk-leif-erikson-cable-canadian-partner"
    ]
   }
  ]
