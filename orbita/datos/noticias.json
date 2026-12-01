@@ -2,6 +2,50 @@
  "nota": "Noticias sobre cables, centros de datos, datos personales y GUARDIANA, cada una confirmada por al menos dos fuentes públicas (las URL quedan aquí; en pantalla solo se dice «Noticia verificada»). Las añade la agencia; la tarea programada «Noticias Órbita» las renueva.",
  "noticias": [
   {
+   "fecha": "2026-12-01",
+   "tema": "cables",
+   "es": "la Autoridad de Telecomunicaciones de Pakistán (PTA) anunció el martes 1 de diciembre que el cable submarino PEACE (Pakistan and East Africa Connecting Europe) está en reparación desde ese día para corregir un «shunt fault» (un cortocircuito eléctrico) y que los trabajos durarán previsiblemente hasta el 10 de diciembre; su operador en el país, Cybernet, ha contratado capacidad adicional en otros cables submarinos para mantener el servicio, y la PTA dice que coordinará con los operadores para evitar cortes; llega tres días después de que se diera por reparado el SEA-ME-WE 5, y PEACE es uno de los siete cables submarinos que dan internet a Pakistán.",
+   "en": "the Pakistan Telecommunication Authority (PTA) announced on Tuesday 1 December that the PEACE (Pakistan and East Africa Connecting Europe) submarine cable has been under repair since that day to fix a shunt fault (an electrical short circuit) and that the work is expected to last until 10 December; its operator in the country, Cybernet, has arranged additional capacity on other submarine cables to keep services running, and the PTA says it will coordinate with operators to avoid outages; it comes three days after SEA-ME-WE 5 was declared repaired, and PEACE is one of the seven submarine cables that bring internet to Pakistan.",
+   "pt": "a Autoridade de Telecomunicações do Paquistão (PTA) anunciou na terça-feira 1 de dezembro que o cabo submarino PEACE (Pakistan and East Africa Connecting Europe) está em reparação desde esse dia para corrigir um «shunt fault» (um curto-circuito elétrico) e que os trabalhos deverão durar até 10 de dezembro; o seu operador no país, a Cybernet, contratou capacidade adicional noutros cabos submarinos para manter o serviço, e a PTA diz que coordenará com os operadores para evitar cortes; surge três dias depois de o SEA-ME-WE 5 ter sido dado como reparado, e o PEACE é um dos sete cabos submarinos que levam internet ao Paquistão.",
+   "fuentes": [
+    "https://www.dawn.com/news/2048314/work-to-repair-fault-on-submarine-cable-expected-to-continue-until-dec-10-pta",
+    "https://english.aaj.tv/news/330482936/peace-submarine-cable-repairs-to-continue-until-december-10-pta"
+   ]
+  },
+  {
+   "fecha": "2026-12-01",
+   "tema": "redes",
+   "es": "el ministro nigeriano de Comunicaciones, Innovación y Economía Digital, Bosun Tijani, anunció en Lagos que la primera piedra del Project BRIDGE, la red de 90.000 km de fibra óptica de acceso abierto que ampliará la troncal del país de unos 35.000 a unos 125.000 km, se pondrá el 2 de diciembre en el estado de Katsina, para extenderla después a las seis zonas geopolíticas en un despliegue de tres a cinco años; es una asociación público-privada de unos 2.000 millones de dólares, de los que unos 800 millones ya están comprometidos por el Banco Mundial (500), el Banco Africano de Desarrollo (200) y el BERD (100), y los 1.200 millones restantes se buscan entre inversores privados, por lo que la propia fecha podría cambiar.",
+   "en": "Nigeria's minister of Communications, Innovation and Digital Economy, Bosun Tijani, announced in Lagos that the groundbreaking of Project BRIDGE, the 90,000 km open-access fibre-optic network that will expand the country's backbone from about 35,000 to about 125,000 km, will take place on 2 December in Katsina State, before extending to the six geopolitical zones in a three-to-five-year rollout; it is a public-private partnership of about 2 billion dollars, of which about 800 million is already committed by the World Bank (500), the African Development Bank (200) and the EBRD (100), with the remaining 1.2 billion sought from private investors, so the date itself could change.",
+   "pt": "o ministro nigeriano das Comunicações, Inovação e Economia Digital, Bosun Tijani, anunciou em Lagos que a primeira pedra do Project BRIDGE, a rede de 90.000 km de fibra ótica de acesso aberto que ampliará a espinha dorsal do país de cerca de 35.000 para cerca de 125.000 km, será lançada a 2 de dezembro no estado de Katsina, para depois se estender às seis zonas geopolíticas numa implantação de três a cinco anos; é uma parceria público-privada de cerca de 2.000 milhões de dólares, dos quais cerca de 800 milhões já estão comprometidos pelo Banco Mundial (500), pelo Banco Africano de Desenvolvimento (200) e pelo BERD (100), e os 1.200 milhões restantes procuram-se entre investidores privados, pelo que a própria data poderá mudar.",
+   "fuentes": [
+    "https://msmeafricaonline.com/fg-targets-december-2-for-90000km-fibre-rollout-across-nigeria/",
+    "https://ng.headtopics.com/news/nigeria-targets-december-2-for-groundbreaking-of-2bn-90330147"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "tema": "centros",
+   "es": "la reunión de los administradores (trustees) de Sprigg Township, en el condado de Adams (Ohio, EE. UU.), terminó de golpe la noche del lunes 30 de noviembre: con la sala llena y decenas de manos aún levantadas, los tres votaron levantar la sesión en plena ronda de preguntas y salieron por la puerta de atrás sin votar la moratoria de un año a centros de datos que la comisión de zonificación les pedía, junto con una orden de parar las obras, contra el campus de Amazon de 1,3 GW y más de 1.000 acres (unas 400 hectáreas) junto a Ginger Ridge Road, valorado en unos 10.000 millones de dólares; los administradores dijeron que querían investigar más, pidieron candidaturas hasta el 18 de diciembre para crear la junta de apelaciones de zonificación, que aún no existe y a la que Amazon quiere pedir un permiso de uso condicional, y no fijaron fecha para votar la moratoria.",
+   "en": "the trustees' meeting of Sprigg Township, in Adams County (Ohio, USA), ended abruptly on the night of Monday 30 November: with a packed room and dozens of hands still raised, the three trustees voted to adjourn in the middle of public questions and left through the back door without voting on the one-year data centre moratorium the zoning commission had asked them for, along with a stop-work order, against Amazon's 1.3 GW campus on more than 1,000 acres (about 400 hectares) by Ginger Ridge Road, valued at about 10 billion dollars; the trustees said they wanted to do more research, asked for applications by 18 December to create the zoning board of appeals, which does not yet exist and from which Amazon intends to seek a conditional use permit, and set no date to vote on the moratorium.",
+   "pt": "a reunião dos administradores (trustees) de Sprigg Township, no condado de Adams (Ohio, EUA), terminou de repente na noite de segunda-feira 30 de novembro: com a sala cheia e dezenas de mãos ainda levantadas, os três votaram encerrar a sessão em plena ronda de perguntas e saíram pela porta das traseiras sem votar a moratória de um ano a centros de dados que a comissão de zonamento lhes pedia, juntamente com uma ordem de paragem das obras, contra o campus da Amazon de 1,3 GW e mais de 1.000 acres (cerca de 400 hectares) junto à Ginger Ridge Road, avaliado em cerca de 10.000 milhões de dólares; os administradores disseram que queriam investigar mais, pediram candidaturas até 18 de dezembro para criar a junta de recursos de zonamento, que ainda não existe e à qual a Amazon quer pedir uma licença de uso condicional, e não marcaram data para votar a moratória.",
+   "fuentes": [
+    "https://www.fox19.com/2026/12/01/spriggs-twp-adjourns-meeting-amid-push-data-center-moratorium/",
+    "https://local12.com/news/local/sprigg-township-meeting-ends-abruptly-residents-push-pause-amazon-data-center-adams-county-tech-technology-development-construction-issues-concerns-moratorium-voters-voting-public-comment-cincinnati"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "tema": "datos",
+   "es": "la cadena alemana de droguerías dm avisó a sus clientes de que un ciberataque a Bazaarvoice, el proveedor estadounidense (Austin, Texas) de reseñas y valoraciones por estrellas que usa su tienda en línea, expuso entre el 15 y el 22 de octubre datos de quienes compraron por internet en Alemania (nombre de pila, correo, número y valor del pedido) y también en Austria y Chequia (allí además el apellido); según dm, sus propios sistemas no fueron atacados, no se vieron afectadas contraseñas ni datos de pago, no hay pruebas de uso indebido, ha pedido una investigación completa a Bazaarvoice y estudia una denuncia penal, y avisa de posibles correos fraudulentos en su nombre; ni dm ni Bazaarvoice han dicho cuántas personas están afectadas, y la neozelandesa Noel Leeming reconoció que el mismo incidente alcanzó a sus clientes.",
+   "en": "German drugstore chain dm warned its customers that a cyberattack on Bazaarvoice, the US (Austin, Texas) provider of product reviews and star ratings used by its online shop, exposed between 15 and 22 October the data of people who ordered online in Germany (first name, email, order number and order value) and also in Austria and the Czech Republic (there also the surname); according to dm, its own systems were not attacked, no passwords or payment data were affected, there is no evidence of misuse, it has asked Bazaarvoice for a full investigation and is considering a criminal complaint, and it warns of possible fraudulent emails in its name; neither dm nor Bazaarvoice has said how many people are affected, and New Zealand retailer Noel Leeming acknowledged that the same incident reached its customers.",
+   "pt": "a cadeia alemã de drogarias dm avisou os seus clientes de que um ciberataque à Bazaarvoice, o fornecedor norte-americano (Austin, Texas) de avaliações e classificações por estrelas que a sua loja em linha usa, expôs entre 15 e 22 de outubro dados de quem comprou pela internet na Alemanha (nome próprio, e-mail, número e valor da encomenda) e também na Áustria e na Chéquia (aí também o apelido); segundo a dm, os seus próprios sistemas não foram atacados, não foram afetadas palavras-passe nem dados de pagamento, não há provas de uso indevido, pediu uma investigação completa à Bazaarvoice e pondera uma queixa-crime, e alerta para possíveis e-mails fraudulentos em seu nome; nem a dm nem a Bazaarvoice disseram quantas pessoas estão afetadas, e a neozelandesa Noel Leeming reconheceu que o mesmo incidente chegou aos seus clientes.",
+   "fuentes": [
+    "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/",
+    "https://beinsure.com/news/dm-customer-data-exposed-cyberattack/"
+   ]
+  },
+  {
    "fecha": "2026-11-30",
    "tema": "cables",
    "es": "TM Technology Services (TM Tech), filial de Telekom Malaysia, empezará el 15 de diciembre de 2026 el cable submarino SALAM (Sambungan Kabel Dasar Laut MADANI), de hasta 2.700 millones de ringgits financiados por el fondo de servicio universal del regulador MCMC: cuatro tramos que unirán la península de Malasia con Sarawak y Sabah, con cuatro pares de fibra reservados para necesidades estratégicas del país (nube soberana, servicios digitales del Gobierno y ciberseguridad) y entrada en servicio por fases hasta el primer trimestre de 2030; según el aviso de TM a la bolsa de Kuala Lumpur, TM Tech se encargará de operarlo y mantenerlo durante 25 años.",
@@ -230,50 +274,6 @@
    "fuentes": [
     "https://www.que.es/2026/10/22/filtracion-capcom-11-millones-cuentas/",
     "https://www.gamereactor.es/la-filtracion-de-capcom-id-expuso-los-datos-de-casi-12-millones-de-cuentas/"
-   ]
-  },
-  {
-   "fecha": "2026-10-21",
-   "tema": "redes",
-   "es": "la Subsecretaría de Telecomunicaciones de Chile (Subtel) confirmó el 21 de octubre ante el Senado que WOM no cumplió el hito de tener instalado el 90 % de las antenas 5G comprometidas al 30 de septiembre (el 10 % restante vence el 31 de diciembre): hubo recepciones de obras rechazadas y la empresa presentó 86 solicitudes de fuerza mayor; Subtel evalúa cobrar garantías de hasta 211.123 UF (unos 8.697 millones de pesos), y el Estado exigirá además en efectivo las 950.000 UF (unos 38 millones de dólares) del acuerdo por el incumplimiento anterior.",
-   "en": "Chile's telecoms regulator Subtel confirmed on 21 October before the Senate that WOM missed the milestone of having 90% of its committed 5G antennas installed by 30 September (the remaining 10% is due on 31 December): some works were rejected at acceptance and the company filed 86 force majeure requests; Subtel is weighing calling guarantees of up to 211,123 UF (about 8,697 million pesos), and the State will also demand in cash the 950,000 UF (about 38 million dollars) from the settlement over the earlier breach.",
-   "pt": "a Subsecretaria de Telecomunicações do Chile (Subtel) confirmou a 21 de outubro perante o Senado que a WOM não cumpriu a meta de ter instaladas 90 % das antenas 5G prometidas até 30 de setembro (os 10 % restantes vencem a 31 de dezembro): houve receções de obras rejeitadas e a empresa apresentou 86 pedidos de força maior; a Subtel avalia cobrar garantias de até 211.123 UF (cerca de 8.697 milhões de pesos), e o Estado exigirá ainda em dinheiro as 950.000 UF (cerca de 38 milhões de dólares) do acordo pelo incumprimento anterior.",
-   "fuentes": [
-    "https://www.biobiochile.cl/noticias/nacional/chile/2026/10/21/subtel-confirma-incumplimiento-de-wom-en-despliegue-de-red-5g-y-evalua-cobro-de-garantias.shtml",
-    "https://www.cnnchile.com/pais/subtel-advierte-incumplimiento-de-wom-en-red-5g-y-evalua-exigir-pago-de-garantias/"
-   ]
-  },
-  {
-   "fecha": "2026-10-21",
-   "tema": "datos",
-   "es": "un juez de Nuevo México (EE. UU.) condenó a Meta a pagar 25.000 millones de dólares, la multa más alta de su historia, por engañar a los usuarios de Facebook sobre quién podía acceder a sus datos personales en el caso Cambridge Analytica; el jurado contó 43 millones de infracciones de la ley de protección al consumidor y Meta anunció que recurrirá.",
-   "en": "a New Mexico (US) judge ordered Meta to pay 25 billion dollars, the largest penalty in its history, for misleading Facebook users about who could access their personal data in the Cambridge Analytica case; the jury counted 43 million violations of the state's consumer protection law and Meta said it will appeal.",
-   "pt": "um juiz do Novo México (EUA) condenou a Meta a pagar 25 mil milhões de dólares, a maior multa da sua história, por enganar os utilizadores do Facebook sobre quem podia aceder aos seus dados pessoais no caso Cambridge Analytica; o júri contou 43 milhões de infrações à lei de proteção do consumidor e a Meta anunciou que vai recorrer.",
-   "fuentes": [
-    "https://www.infobae.com/tecno/2026/10/21/meta-debera-pagar-usd-25000-millones-a-nuevo-mexico-la-mayor-multa-en-su-historia/",
-    "https://www.yucatan.com.mx/mundo/2026/10/21/meta-debera-pagar-multa-millonaria-por-el-caso-cambridge-analytica-en-nuevo-mexico.html"
-   ]
-  },
-  {
-   "fecha": "2026-10-21",
-   "tema": "centros",
-   "es": "en dos noches seguidas los ataques rusos sobre Kiev alcanzaron dos centros de datos: el de Datagroup (19 de octubre) quedó completamente destruido y no podrá recuperarse, y el de GigaCenter (20 de octubre) sufrió daños críticos y avisó a sus clientes de posibles interrupciones en los equipos alojados allí.",
-   "en": "on two consecutive nights Russian attacks on Kyiv hit two data centers: Datagroup's (19 October) was completely destroyed and cannot be restored, and GigaCenter's (20 October) suffered critical damage and warned its customers of possible disruptions to the equipment hosted there.",
-   "pt": "em duas noites seguidas os ataques russos sobre Kiev atingiram dois centros de dados: o da Datagroup (19 de outubro) ficou completamente destruído e não poderá ser recuperado, e o da GigaCenter (20 de outubro) sofreu danos críticos e avisou os clientes de possíveis interrupções nos equipamentos ali alojados.",
-   "fuentes": [
-    "https://en.interfax.com.ua/news/telecom/1223706.html",
-    "https://biz.liga.net/en/it/news/the-gigacenter-data-center-in-kyiv-ceased-operations-following-an-attack-by-russia"
-   ]
-  },
-  {
-   "fecha": "2026-10-20",
-   "tema": "centros",
-   "es": "el concejo de Memphis (EE. UU.) rechazó el 20 de octubre, con un empate 6–6, una moratoria de 18 meses a nuevos centros de datos tras cinco horas y media de debate; la ciudad acoge los centros de datos de xAI de Elon Musk y el alcalde ha encargado una revisión de 90 días de las normas para grandes centros.",
-   "en": "the Memphis (USA) city council rejected on 20 October, in a 6–6 tie, an 18-month moratorium on new data centres after five and a half hours of debate; the city hosts Elon Musk's xAI data centres and the mayor has ordered a 90-day review of the rules for large data centres.",
-   "pt": "a câmara municipal de Memphis (EUA) rejeitou a 20 de outubro, num empate 6–6, uma moratória de 18 meses a novos centros de dados após cinco horas e meia de debate; a cidade acolhe os centros de dados da xAI de Elon Musk e o presidente da câmara encomendou uma revisão de 90 dias das regras para grandes centros.",
-   "fuentes": [
-    "https://www.datacenterdynamics.com/en/news/memphis-data-center-moratorium-xai-elon-musk/",
-    "https://www.newsweek.com/memphis-faces-data-center-reckoning-as-freeze-sparks-city-hall-brawl-12596729"
    ]
   }
  ]
