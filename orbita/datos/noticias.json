@@ -4,6 +4,50 @@
   {
    "fecha": "2026-12-01",
    "tema": "cables",
+   "es": "el Ministerio de Ciencia y Tecnología de Vietnam entregó el 1 de diciembre a Stavian HighTech Infrastructure (grupo Stavian) la licencia, expedida el 25 de noviembre, para tender MViSTA, el primer cable submarino internacional de propiedad privada del país: unos 2.500 km y cinco llegadas en cuatro países (Vung Tau en Vietnam, Tuas en Singapur, Rayong y Songkhla en Tailandia y Pengerang en Malasia), 16 pares de fibra y hasta 576 Tbit/s de capacidad de diseño (432 Tbit/s reservados a la conectividad de Vietnam); lo desarrolla con la singapurense AsiaHub One, Alcatel Submarine Networks suministra el cable y OMS Group (Malasia) lo instala, con entrada en servicio prevista para 2029.",
+   "en": "Vietnam's Ministry of Science and Technology presented Stavian HighTech Infrastructure (Stavian Group) on 1 December with the licence, issued on 25 November, to lay MViSTA, the country's first privately owned international submarine cable: about 2,500 km and five landings in four countries (Vung Tau in Vietnam, Tuas in Singapore, Rayong and Songkhla in Thailand and Pengerang in Malaysia), 16 fibre pairs and a design capacity of up to 576 Tbit/s (432 Tbit/s set aside for Vietnam's connectivity); it is being developed with Singapore's AsiaHub One, Alcatel Submarine Networks supplies the cable and OMS Group (Malaysia) will install it, with service expected in 2029.",
+   "pt": "o Ministério da Ciência e Tecnologia do Vietname entregou a 1 de dezembro à Stavian HighTech Infrastructure (grupo Stavian) a licença, emitida a 25 de novembro, para lançar o MViSTA, o primeiro cabo submarino internacional de propriedade privada do país: cerca de 2.500 km e cinco amarrações em quatro países (Vung Tau no Vietname, Tuas em Singapura, Rayong e Songkhla na Tailândia e Pengerang na Malásia), 16 pares de fibra e capacidade de projeto de até 576 Tbit/s (432 Tbit/s reservados à conectividade do Vietname); é desenvolvido com a singapurense AsiaHub One, a Alcatel Submarine Networks fornece o cabo e o OMS Group (Malásia) fará a instalação, com entrada em serviço prevista para 2029.",
+   "fuentes": [
+    "https://en.vietnamplus.vn/vietnams-first-privately-owned-submarine-cable-gets-installation-licence-post356424.vnp",
+    "https://m.thewire.in/article/ptiprnews/stavian-hightech-infrastructure-receives-license-to-deploy-vietnams-first-privately-owned-international-submarine-cable-2"
+   ]
+  },
+  {
+   "fecha": "2026-12-01",
+   "tema": "centros",
+   "es": "el concejo de Denton (Texas, EE. UU.) aprobó por unanimidad (6-0) el martes 1 de diciembre una moratoria de 90 días a los nuevos centros de datos: la ciudad deja de admitir y tramitar solicitudes, permisos de obra y contratos de suministro para nuevos centros hasta el 1 de marzo (prorrogable una sola vez otros 90 días, hasta el 31 de mayo), porque su única depuradora y la red de agua están al límite y la eléctrica municipal solo dispone de unos 75 MW de capacidad de transmisión; los proyectos ya aprobados y las dos instalaciones de Core Scientific y Qumulus AI en suelo municipal quedan fuera, y la ley estatal impide a la ciudad repetir la moratoria en dos años.",
+   "en": "the Denton City Council (Texas, US) unanimously (6-0) approved on Tuesday 1 December a 90-day moratorium on new data centers: the city stops accepting and processing applications, building permits and utility service agreements for new data centers until 1 March (extendable once by another 90 days, to 31 May), because its only wastewater plant and water system are at or near capacity and the municipal electric utility has only about 75 MW of transmission capacity left; projects already approved and the two Core Scientific and Qumulus AI facilities on city-leased land are exempt, and state law bars the city from imposing another such moratorium for two years.",
+   "pt": "a câmara municipal de Denton (Texas, EUA) aprovou por unanimidade (6-0) na terça-feira 1 de dezembro uma moratória de 90 dias a novos centros de dados: a cidade deixa de aceitar e tramitar pedidos, licenças de construção e contratos de fornecimento para novos centros até 1 de março (prorrogável uma só vez por mais 90 dias, até 31 de maio), porque a sua única estação de tratamento de águas e a rede de água estão no limite e a elétrica municipal só dispõe de cerca de 75 MW de capacidade de transmissão; os projetos já aprovados e as duas instalações da Core Scientific e da Qumulus AI em terreno municipal ficam de fora, e a lei estadual impede a cidade de repetir a moratória durante dois anos.",
+   "fuentes": [
+    "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
+    "https://www.fox4news.com/news/denton-passes-90-day-moratorium-new-data-center-developments"
+   ]
+  },
+  {
+   "fecha": "2026-12-01",
+   "tema": "datos",
+   "es": "la ministra de Asuntos Exteriores de Canadá, Anita Anand, confirmó el martes 1 de diciembre que el ataque informático al sistema de permisos de exportación NEXCOL (New Export Controls Online) de Global Affairs Canada, descubierto el miércoles 25 de noviembre, afectó a unos 125.000 documentos y a unas 4.600 personas y organizaciones, a las que el ministerio ha avisado una por una; el sistema estuvo apagado y volvió el sábado 28, el Gobierno enmarca el incidente en semanas de actividad no autorizada en redes federales con herramientas de IA, no ha identificado a los atacantes, y el ministro de Defensa, David McGuinty, no pudo confirmar si hubo datos personales de ciudadanos entre lo robado.",
+   "en": "Canada's Foreign Affairs Minister Anita Anand confirmed on Tuesday 1 December that the cyberattack on Global Affairs Canada's NEXCOL (New Export Controls Online) export-permit system, discovered on Wednesday 25 November, affected about 125,000 documents and some 4,600 people and organisations, all of whom the ministry has contacted directly; the system was taken offline and restored on Saturday 28 November, the government ties the incident to weeks of unauthorised activity on federal networks using AI-enabled tools, the attackers have not been identified, and Defence Minister David McGuinty could not confirm whether Canadians' personal information was among the stolen data.",
+   "pt": "a ministra dos Negócios Estrangeiros do Canadá, Anita Anand, confirmou na terça-feira 1 de dezembro que o ciberataque ao sistema de licenças de exportação NEXCOL (New Export Controls Online) da Global Affairs Canada, descoberto na quarta-feira 25 de novembro, afetou cerca de 125.000 documentos e cerca de 4.600 pessoas e organizações, todas avisadas diretamente pelo ministério; o sistema esteve desligado e voltou no sábado 28, o Governo enquadra o incidente em semanas de atividade não autorizada em redes federais com ferramentas de IA, os atacantes não foram identificados e o ministro da Defesa, David McGuinty, não pôde confirmar se havia dados pessoais de cidadãos entre o que foi roubado.",
+   "fuentes": [
+    "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+    "https://medicinehatnews.com/news/national-news/2026/12/01/export-data-breach-affected-4600-people-organizations-and-125000-documents-anand/"
+   ]
+  },
+  {
+   "fecha": "2026-12-01",
+   "tema": "redes",
+   "es": "SK Telecom puso en marcha el 1 de diciembre su servicio comercial de 5G «standalone» (SA, con núcleo de red propio y sin apoyarse en LTE) en Corea del Sur, un día después de LG U+ (30 de noviembre) y más de cinco años después de KT (julio de 2021), de modo que los tres operadores del país ya tienen 5G SA en todo el territorio: SK Telecom arranca con 18 modelos de teléfono (Galaxy S25 y S26 e iPhone 17 y 18, entre otros), prueba el «network slicing» (redes virtuales dentro de la misma red física) con 10.000 clientes hasta el 28 de febrero de 2027 y estrena llamadas de voz sobre 5G (VoNR), mientras el Ministerio de Ciencia y TIC prepara nuevas métricas de calidad para la red SA.",
+   "en": "SK Telecom launched its commercial 5G standalone (SA, with its own core network and no reliance on LTE) service in South Korea on 1 December, a day after LG U+ (30 November) and more than five years after KT (July 2021), so all three of the country's carriers now run 5G SA nationwide: SK Telecom starts with 18 phone models (Galaxy S25 and S26 and iPhone 17 and 18 series, among others), is trialling network slicing (virtual networks within the same physical network) with 10,000 customers until 28 February 2027 and introduces voice calls over 5G (VoNR), while the Ministry of Science and ICT prepares new quality metrics for SA networks.",
+   "pt": "a SK Telecom lançou a 1 de dezembro o seu serviço comercial de 5G «standalone» (SA, com núcleo de rede próprio e sem depender do LTE) na Coreia do Sul, um dia depois da LG U+ (30 de novembro) e mais de cinco anos depois da KT (julho de 2021), de modo que as três operadoras do país já têm 5G SA em todo o território: a SK Telecom começa com 18 modelos de telemóvel (Galaxy S25 e S26 e iPhone 17 e 18, entre outros), testa o «network slicing» (redes virtuais dentro da mesma rede física) com 10.000 clientes até 28 de fevereiro de 2027 e estreia chamadas de voz sobre 5G (VoNR), enquanto o Ministério da Ciência e TIC prepara novas métricas de qualidade para a rede SA.",
+   "fuentes": [
+    "https://www.communicationstoday.co.in/south-korea-completes-nationwide-5g-standalone-rollout/",
+    "https://telecomtalk.info/sktelecom-galaxy-s25-first-standalone-5g-wave/1014560/"
+   ]
+  },
+  {
+   "fecha": "2026-12-01",
+   "tema": "cables",
    "es": "la Autoridad de Telecomunicaciones de Pakistán (PTA) anunció el martes 1 de diciembre que el cable submarino PEACE (Pakistan and East Africa Connecting Europe) está en reparación desde ese día para corregir un «shunt fault» (un cortocircuito eléctrico) y que los trabajos durarán previsiblemente hasta el 10 de diciembre; su operador en el país, Cybernet, ha contratado capacidad adicional en otros cables submarinos para mantener el servicio, y la PTA dice que coordinará con los operadores para evitar cortes; llega tres días después de que se diera por reparado el SEA-ME-WE 5, y PEACE es uno de los siete cables submarinos que dan internet a Pakistán.",
    "en": "the Pakistan Telecommunication Authority (PTA) announced on Tuesday 1 December that the PEACE (Pakistan and East Africa Connecting Europe) submarine cable has been under repair since that day to fix a shunt fault (an electrical short circuit) and that the work is expected to last until 10 December; its operator in the country, Cybernet, has arranged additional capacity on other submarine cables to keep services running, and the PTA says it will coordinate with operators to avoid outages; it comes three days after SEA-ME-WE 5 was declared repaired, and PEACE is one of the seven submarine cables that bring internet to Pakistan.",
    "pt": "a Autoridade de Telecomunicações do Paquistão (PTA) anunciou na terça-feira 1 de dezembro que o cabo submarino PEACE (Pakistan and East Africa Connecting Europe) está em reparação desde esse dia para corrigir um «shunt fault» (um curto-circuito elétrico) e que os trabalhos deverão durar até 10 de dezembro; o seu operador no país, a Cybernet, contratou capacidade adicional noutros cabos submarinos para manter o serviço, e a PTA diz que coordenará com os operadores para evitar cortes; surge três dias depois de o SEA-ME-WE 5 ter sido dado como reparado, e o PEACE é um dos sete cabos submarinos que levam internet ao Paquistão.",
@@ -230,50 +274,6 @@
    "fuentes": [
     "https://www.dawn.com/news/2046093",
     "https://www.techjuice.pk/transworld-expects-submarine-cable-repairs-to-finish-by-dec-6/"
-   ]
-  },
-  {
-   "fecha": "2026-10-22",
-   "tema": "cables",
-   "es": "Korda Networks (la antigua Farice) confirmó el 21 de octubre las llegadas de Auður, su nuevo cable entre Islandia y Escocia: Meðalland, en la costa sur islandesa, e Irvine Bay, en el fiordo de Clyde al oeste de Glasgow; tendrá unos 1.300 km y entre 16 y 24 pares de fibra, el estudio del fondo marino se hará en el verano de 2027 y la entrada en servicio se prevé entre finales de 2029 y principios de 2030.",
-   "en": "Korda Networks (formerly Farice) confirmed on 21 October the landings of Auður, its new cable between Iceland and Scotland: Meðalland, on Iceland's south coast, and Irvine Bay, on the Firth of Clyde west of Glasgow; it will be about 1,300 km long with 16 to 24 fibre pairs, the seabed survey is planned for summer 2027 and service is expected between late 2029 and early 2030.",
-   "pt": "a Korda Networks (a antiga Farice) confirmou a 21 de outubro as amarrações do Auður, o seu novo cabo entre a Islândia e a Escócia: Meðalland, na costa sul islandesa, e Irvine Bay, no fiorde de Clyde a oeste de Glasgow; terá cerca de 1.300 km e entre 16 e 24 pares de fibra, o estudo do fundo marinho será feito no verão de 2027 e a entrada em serviço está prevista entre o final de 2029 e o início de 2030.",
-   "fuentes": [
-    "https://subtelforum.com/audur-confirms-iceland-scotland-landing-sites/",
-    "https://www.ispreview.co.uk/index.php/2026/10/future-audur-subsea-fibre-link-between-iceland-and-uk-makes-progress.html"
-   ]
-  },
-  {
-   "fecha": "2026-10-22",
-   "tema": "centros",
-   "es": "la estadounidense Crusoe anunció el 22 de octubre, con la paraguaya Araico, su primer centro de datos en América Latina: junto a la central hidroeléctrica de Itaipú (Paraguay), alimentado con su energía, con hasta 106 MW de capacidad informática y opción de llegar a unos 280 MW; la primera fase está prevista para mediados de 2027 y el anuncio coincidió con la visita a Paraguay del subsecretario de Estado de EE. UU., Christopher Landau.",
-   "en": "US firm Crusoe announced on 22 October, with Paraguay's Araico, its first data centre in Latin America: next to the Itaipú hydroelectric plant (Paraguay), powered by its energy, with up to 106 MW of IT capacity and an option to reach about 280 MW; the first phase is planned for mid-2027 and the announcement coincided with US Deputy Secretary of State Christopher Landau's visit to Paraguay.",
-   "pt": "a norte-americana Crusoe anunciou a 22 de outubro, com a paraguaia Araico, o seu primeiro centro de dados na América Latina: junto à central hidroelétrica de Itaipu (Paraguai), alimentado com a sua energia, com até 106 MW de capacidade informática e opção de chegar a cerca de 280 MW; a primeira fase está prevista para meados de 2027 e o anúncio coincidiu com a visita ao Paraguai do subsecretário de Estado dos EUA, Christopher Landau.",
-   "fuentes": [
-    "https://www.datacenterdynamics.com/en/news/crusoe-to-develop-106mw-data-center-site-in-paraguay/",
-    "https://www.infobae.com/america/agencias/2026/10/22/la-fabrica-de-ia-crusoe-construira-en-paraguay-un-centro-de-datos-alimentado-con-itaipu/"
-   ]
-  },
-  {
-   "fecha": "2026-10-22",
-   "tema": "centros",
-   "es": "el ministro español de Transformación Digital, Óscar López, dijo el 22 de octubre que el Gobierno sigue trabajando en el real decreto de centros de datos y no puso fecha a su aprobación; la norma exigirá que al menos el 80 % de la electricidad que consuman venga de fuentes renovables y, según el ministro, garantizará las inversiones sin encarecer la factura de la luz; preguntado por una posible pausa de Google en España, respondió que la empresa seguirá invirtiendo.",
-   "en": "Spain's minister for Digital Transformation, Óscar López, said on 22 October that the government is still working on the royal decree on data centres and set no date for its approval; the rule will require at least 80% of the electricity they consume to come from renewable sources and, according to the minister, will secure investment without raising electricity bills; asked about a possible pause by Google in Spain, he replied that the company will keep investing.",
-   "pt": "o ministro espanhol da Transformação Digital, Óscar López, disse a 22 de outubro que o Governo continua a trabalhar no decreto real dos centros de dados e não marcou data para a sua aprovação; a norma exigirá que pelo menos 80 % da eletricidade que consomem venha de fontes renováveis e, segundo o ministro, garantirá os investimentos sem encarecer a fatura da luz; questionado sobre uma possível pausa da Google em Espanha, respondeu que a empresa continuará a investir.",
-   "fuentes": [
-    "https://www.infobae.com/espana/agencias/2026/10/22/el-gobierno-trabaja-en-sellar-inversiones-en-centros-de-datos-sin-afectar-a-otros-sectores/",
-    "https://www.pressdigital.es/articulo/economia/2026-10-22/6061745-lopez-no-fija-fecha-real-decreto-centros-datos-garantiza-norma-asegurara-inversiones"
-   ]
-  },
-  {
-   "fecha": "2026-10-22",
-   "tema": "datos",
-   "es": "Capcom reconoció el 22 de octubre que un acceso no autorizado del 19 de octubre expuso los correos y metadatos (fechas de alta y último acceso, IP) de 11.774.247 cuentas Capcom ID en todo el mundo; las contraseñas y las tarjetas no se vieron afectadas, pero el atacante cambió la contraseña de 196 cuentas y la empresa avisa de posibles correos de phishing.",
-   "en": "Capcom acknowledged on 22 October that unauthorised access on 19 October exposed the email addresses and metadata (sign-up and last-login dates, IP) of 11,774,247 Capcom ID accounts worldwide; passwords and card data were not affected, but the attacker changed the password of 196 accounts and the company warns of possible phishing emails.",
-   "pt": "a Capcom reconheceu a 22 de outubro que um acesso não autorizado a 19 de outubro expôs os e-mails e metadados (datas de registo e último acesso, IP) de 11.774.247 contas Capcom ID em todo o mundo; as palavras-passe e os cartões não foram afetados, mas o atacante alterou a palavra-passe de 196 contas e a empresa alerta para possíveis e-mails de phishing.",
-   "fuentes": [
-    "https://www.que.es/2026/10/22/filtracion-capcom-11-millones-cuentas/",
-    "https://www.gamereactor.es/la-filtracion-de-capcom-id-expuso-los-datos-de-casi-12-millones-de-cuentas/"
    ]
   }
  ]
