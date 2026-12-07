@@ -190,7 +190,7 @@ bruckandermur	AT	47.406	15.258	8918	Bruck an der Mur
 dornbirn	AT	47.41427	9.74195	52252	Dornbirn
 feldkirch	AT	47.23645	9.59734	36643	Feldkirch
 graz	AT	47.06733	15.44197	303270	Graz
-innsbruck	AT	47.26266	11.39454	19966	Innsbruck
+innsbruck	AT	47.26266	11.39454	132493	Innsbruck
 landeck	AT	47.13988	10.56593	7766	Landeck
 linz	AT	48.30639	14.28611	214272	Linz
 muerzzuschlag	AT	47.6066	15.67226	5408	Mürzzuschlag
@@ -471,7 +471,7 @@ savalou	BJ	7.92807	1.97558	38162	Savalou
 save	BJ	8.03424	2.4866	31444	Savé
 tanguieta	BJ	10.62118	1.26651	27094	Tanguiéta
 tchaourou	BJ	8.88649	2.59753	43862	Tchaourou
-gustavia	BL	17.89618	-62.84978	5988	Gustavia
+gustavia	BL	17.895	-62.851	5988	Gustavia
 hamilton	BM	32.2949	-64.78303	902	Hamilton
 bandarseribegawan	BN	4.89035	114.94006	64409	Bandar Seri Begawan
 bangar	BN	4.70861	115.07167	3970	Bangar
@@ -1482,7 +1482,7 @@ kutaisi	GE	42.26791	42.69459	135201	Kutaisi
 poti	GE	42.14272	41.67384	41175	Poti
 samtredia	GE	42.1537	42.33517	21063	Samtredia
 senaki	GE	42.27077	42.06334	14991	Senaki
-tbilisi	GE	41.69143	44.83412	1049498	Tbilisi
+tbilisi	GE	41.69143	44.83412	1331485	Tbilisi
 zestaponi	GE	42.10752	43.03291	20183	Zestaponi
 cayenne	GF	4.9381	-52.33455	61550	Cayenne
 kourou	GF	5.16281	-52.64265	24029	Kourou
@@ -1868,7 +1868,7 @@ dundalk	IE	54.0	-6.41667	43112	Dundalk
 fermoy	IE	52.13583	-8.27583	6585	Fermoy
 galway	IE	53.27245	-9.05095	85910	Galway
 killala	IE	54.21165	-9.2201	562	Killala
-kinnegad	IE	53.45222	-7.09972	2662	Kinnegad
+kinnegad	IE	53.455	-7.103	2662	Kinnegad
 loughshinny	IE	53.54917	-6.08278	670	Loughshinny
 naas	IE	53.21583	-6.66694	20713	Naas
 portlaoise	IE	53.03441	-7.29979	23494	Portlaoise
@@ -4314,6 +4314,7 @@ tuyhoa	VN	13.09546	109.32094	155921	Tuy Hòa
 vinh	VN	18.67337	105.69232	790000	Vinh
 vinhlong	VN	10.25369	105.9722	137870	Vĩnh Long
 vungtau	VN	10.34599	107.08426	464860	Vũng Tàu
+mele	VU	-17.68891	168.27113	6453	Mele
 portvila	VU	-17.73648	168.31366	35901	Port-Vila
 falaleu	WF	-13.29266	-176.18328	626	Falaleu
 halalo	WF	-13.3454	-176.21464	563	Halalo
