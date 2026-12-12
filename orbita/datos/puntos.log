@@ -1,0 +1,7 @@
+  fallo 1/1 en https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway
+  Overpass: respuesta no es JSON
+edificios data_center sin etiqueta telecom: 1068
+campus juntados: 132 · edificios quitados de la lista: 409
+campus con operador (ronda 38): 16 de 16
+wikidata centros: 86 edificios, 60 empresas
+puntos: {'aterrizaje': 57, 'datos': 4019, 'intercambio': 24}
